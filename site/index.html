@@ -9,7 +9,7 @@
 <meta property="og:image" content="https://blockshell.st4ck.kr/assets/island.png">
 <link rel="icon" href="assets/icon.png">
 <link rel="preload" href="assets/PretendardVariable.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css?v=2">
 <script src="app.js" defer></script>
 </head>
 <body id="top">
@@ -47,16 +47,45 @@
 <div><svg viewBox="0 0 16 16"><path fill="#e05c2d" d="M6 1h2v2H6v2H4V3h2zm4 1h2v2h-2v2H8V4h2z"/><path fill="#3368a4" d="M2 7h13v4h-3v2H4v-1H3V9H2zm-1 7h13v1H1z"/><path fill="#83bceb" d="M3 7h8v2H3zm1 3h6v2H4z"/><path fill="#fff" d="M12 8h2v2h-2z"/></svg><div>Java<strong>25</strong></div></div>
 <div><svg viewBox="0 0 16 16"><path fill="#493c75" d="M1 2h14v11H9v1h3v1H4v-1h3v-1H1z"/><path fill="#8883d5" d="M2 3h12v8H2z"/><path fill="#e9ebff" d="M4 5h1v1h1v1H5v1H4V7h1V6H4zm3 3h4v1H7z"/></svg><div data-spec>OS<strong>Windows <small data-en="tested">검증 완료</small></strong></div></div>
 </section>
-<section id="install" class="wrap guide"><div><div class="kicker">01 / INSTALL</div><h2 data-en="Installation">설치 방법</h2><p data-en="Install on the client only. No server setup is needed.">내 PC에만 설치하세요. 서버 설정은 필요 없습니다.</p></div>
-<ol>
-<li><h3 data-en="Set up Fabric">Fabric 환경 준비</h3><p data-en="Use Java 25 and install Fabric Loader 0.20.1 or newer for Minecraft 26.4.">Java 25 환경에서 마인크래프트 26.4용 Fabric Loader 0.20.1 이상을 설치하세요.</p><a href="https://fabricmc.net/use/installer/">Fabric Loader ↗</a></li>
-<li><h3 data-en="Download both files">두 파일 다운로드</h3><p data-en="Get Fabric API and BlockShell for Minecraft 26.4.">마인크래프트 26.4에 맞는 Fabric API와 BlockShell을 받으세요.</p><a href="https://www.curseforge.com/minecraft/mc-mods/fabric-api/files/10273003">Fabric API ↗</a> <a href="https://github.com/stack1245/BlockShell/releases/download/v1.0.0/BlockShell.jar">BlockShell.jar ↓</a></li>
-<li><h3 data-en="Add the mods and launch">모드 추가 후 실행</h3><p data-en="Place both JARs in the instance’s mods folder. Launch Fabric, enter a world and press F7.">플레이할 인스턴스의 mods 폴더에 두 JAR 파일을 넣으세요. Fabric으로 월드에 접속하고 F7을 누르세요.</p></li>
-</ol></section>
-<section id="usage"><div class="wrap guide"><div><div class="kicker">02 / USAGE</div><h2 data-en="Using the shell">사용법</h2><p data-en="Your session stays active while the terminal is hidden.">화면을 숨겨도 셸은 계속 실행됩니다.</p></div>
-<div><dl><div><dt data-en="Open or resume">열기 · 다시 열기</dt><dd><kbd>F7</kbd></dd></div><div><dt data-en="Hide">숨기기</dt><dd><kbd>F7</kbd> / <kbd>Esc</kbd></dd></div><div><dt data-en="Try a command">명령 실행 예시</dt><dd>echo BlockShell <kbd>Enter</kbd></dd></div><div><dt data-en="End the session">세션 종료</dt><dd>exit <kbd>Enter</kbd></dd></div></dl>
-<p class="warning" data-en="Commands run on your computer with Minecraft’s permissions and can modify or delete files. Only run commands you understand.">명령어는 마인크래프트와 같은 권한으로 내 PC에서 실행됩니다. 파일을 바꾸거나 삭제할 수 있으니 내용을 이해하는 명령어만 실행하세요.</p></div></div></section>
-<section id="faq" class="wrap guide"><div><div class="kicker">03 / FAQ</div><h2 data-en="Common questions">자주 묻는 질문</h2></div><div>
+<section id="install" class="wrap guide">
+  <h2 data-en="Installation">설치 방법</h2>
+  <ol role="list">
+    <li>
+      <h3 data-en="Install Fabric">Fabric 설치</h3>
+      <p data-en="Use Java 25 and Fabric Loader 0.20.1 or later for Minecraft 26.4. Install on your PC only.">내 PC에 Java 25와 마인크래프트 26.4용 Fabric Loader 0.20.1 이상을 설치하세요.</p>
+      <a href="https://fabricmc.net/use/installer/">Fabric Loader <svg aria-hidden="true"><use href="#external"/></svg></a>
+    </li>
+    <li>
+      <h3 data-en="Download both mods">모드 다운로드</h3>
+      <p data-en="Download Fabric API for Minecraft 26.4 and BlockShell. Keep both JAR files as they are.">Fabric API와 BlockShell을 받으세요. 두 파일 모두 압축을 풀 필요가 없습니다.</p>
+      <div><a href="https://www.curseforge.com/minecraft/mc-mods/fabric-api/files/10273003">Fabric API <svg aria-hidden="true"><use href="#external"/></svg></a>
+      <a href="https://github.com/stack1245/BlockShell/releases/download/v1.0.0/BlockShell.jar">BlockShell.jar <svg aria-hidden="true"><use href="#down"/></svg></a></div>
+    </li>
+    <li>
+      <h3 data-en="Launch the game">게임 실행</h3>
+      <p><span data-en="Place both files in your instance’s">플레이할 인스턴스의</span> <code>mods</code> <span data-en="folder. Launch Fabric and enter a world.">폴더에 두 파일을 넣고 Fabric으로 게임을 실행한 뒤 월드에 들어가세요.</span></p>
+    </li>
+  </ol>
+</section>
+<section id="usage" class="wrap guide">
+  <div>
+    <h2 data-en="Using the terminal">터미널 사용법</h2>
+    <p><kbd>F7</kbd><span data-en=" opens the terminal. Type echo BlockShell and press ">을 눌러 터미널을 열고 echo BlockShell을 입력한 뒤 </span><kbd>Enter</kbd><span data-en=" to see the result.">를 눌러 보세요.</span></p>
+    <p><kbd>F7</kbd> <span data-en="or">또는</span> <kbd>Esc</kbd><span data-en=" hides the terminal and keeps the shell running. To end the session, type ">로 화면을 숨겨도 셸은 계속 실행됩니다. 세션을 끝내려면 </span><code>exit</code><span data-en=" and press Enter.">를 입력하고 Enter를 누르세요.</span></p>
+  </div>
+  <figure>
+    <div class="terminal">
+      <div class="title"><img src="assets/icon.png" width="24" height="24" alt="">PowerShell</div>
+      <pre><span>PS C:&#92;Users&#92;Steve&gt;</span> echo BlockShell
+BlockShell
+<span>PS C:&#92;Users&#92;Steve&gt;</span> <i aria-hidden="true"></i></pre>
+    </div>
+    <figcaption data-en="Commands run on your PC with Minecraft’s permissions. They can change or delete files. Only run commands you understand.">명령어는 내 PC에서 마인크래프트와 같은 권한으로 실행됩니다. 파일이 변경되거나 삭제될 수 있으니 어떤 작업을 하는지 확인한 뒤 실행하세요.</figcaption>
+  </figure>
+</section>
+<section id="faq" class="wrap guide">
+<h2 data-en="Frequently asked questions">자주 묻는 질문</h2>
+<div>
 <details><summary data-en="How do I switch shells?">셸은 어떻게 바꾸나요?</summary><p data-en="Open Options → BlockShell, select a detected shell and click Done. End the existing session with exit and reopen the terminal.">설정 → BlockShell에서 감지된 셸을 선택하고 완료를 누르세요. 기존 셸을 exit로 종료하고 다시 열면 적용됩니다.</p></details>
 <details><summary data-en="Can I change the shortcut?">F7 대신 다른 키를 쓸 수 있나요?</summary><p data-en="Yes. Go to Options → Controls → Key Binds → BlockShell → Toggle Terminal.">설정 → 조작 → 키 설정 → BlockShell → 터미널 토글에서 원하는 키로 바꿀 수 있습니다.</p></details>
 <details><summary data-en="Which operating systems are supported?">어떤 운영체제에서 쓸 수 있나요?</summary><p data-en="Windows PowerShell and CMD have been tested. Linux and macOS shell detection is included, but has not been tested on those systems.">Windows에서 PowerShell과 CMD를 검증했습니다. Linux와 macOS의 셸 자동 감지는 해당 운영체제에서 아직 테스트하지 않았습니다.</p></details>
