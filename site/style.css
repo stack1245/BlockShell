@@ -1,7 +1,7 @@
-@font-face{font-family:Pretendard;src:url(assets/PretendardVariable.woff2) format("woff2");font-weight:100 900;font-display:swap}
+@font-face{font-family:BlockShellSans;src:url(assets/blockshell-sans.woff2) format("woff2");font-weight:100 900;font-display:swap}
 :root{--ink:#131c1a;--muted:#505d58;--green:#008646;--line:#dbe3dd;--lime:#52ef85;--paper:#fafcf8;--radius:9px}
 *{box-sizing:border-box}
-body{margin:0;color:var(--ink);font:500 16px/1.6 Pretendard,system-ui,sans-serif;letter-spacing:-.015em;word-break:keep-all;overflow-wrap:anywhere}
+body{margin:0;color:var(--ink);font:500 16px/1.6 BlockShellSans,system-ui,sans-serif;letter-spacing:-.015em;word-break:keep-all;overflow-wrap:anywhere}
 html{scroll-behavior:smooth;scroll-padding-top:18px}
 a,button{color:inherit;text-decoration:none;cursor:pointer}
 button{font:inherit;border:0;background:none;padding:0}
@@ -16,7 +16,7 @@ header{position:relative;z-index:4;border-bottom:1px solid var(--line);backgroun
 .bar,.tools,nav,.github,.release,#language,.btn,.actions,footer .wrap{display:flex;align-items:center}
 .bar{height:82px;justify-content:space-between}
 .brand{width:180px;display:block;overflow:hidden}
-.brand img{display:block;width:117%;height:auto;margin:-3% 0 -3% -8.8%}
+.brand img{aspect-ratio:3/1;display:block;width:117%;height:auto;margin:-3% 0 -3% -8.8%}
 nav{gap:40px;font-weight:650}
 nav a{padding:10px 0}
 .tools{gap:24px;position:relative}
@@ -48,7 +48,7 @@ p{color:var(--muted);line-height:1.68}
 .btn:active{transform:translateY(3px);box-shadow:0 1px var(--ink)}
 .meta{font-size:14px;color:#586860;display:flex;gap:8px;margin-top:20px}
 .art{position:relative}
-.art img{width:100%;display:block;filter:drop-shadow(0 20px 12px #21492119)}
+.art img{aspect-ratio:1402/1122;width:100%;height:auto;display:block;filter:drop-shadow(0 20px 12px #21492119)}
 .art i{position:absolute;width:23px;aspect-ratio:1;background:#32c86a;clip-path:polygon(40% 0,60% 0,60% 35%,70% 35%,70% 40%,100% 40%,100% 60%,65% 60%,65% 70%,60% 70%,60% 100%,40% 100%,40% 65%,30% 65%,30% 60%,0 60%,0 40%,35% 40%,35% 30%,40% 30%)}
 .art i:first-child{top:12%;left:6%}
 .art i:nth-child(2){right:-1%;bottom:15%;width:31px}
