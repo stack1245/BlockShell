@@ -1,4 +1,4 @@
-http://:8080 {
+http://:14401 {
     bind 127.0.0.1
     root * /srv/blockshell/current
     encode gzip
