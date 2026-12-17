@@ -1,2 +1,68 @@
-# BlockShell
-A client-side Fabric mod that opens a local OS shell inside Minecraft. Download BlockShell.jar from Releases. Commands run with your user permissions.
+<p align="center">
+  <img src="assets/logo.png" width="480" alt="BlockShell">
+</p>
+
+<p align="center">
+  <a href="#english">English</a> · <a href="#한국어">한국어</a> ·
+  <a href="https://github.com/stack1245/BlockShell/releases/latest/download/BlockShell.jar">Download BlockShell.jar</a>
+</p>
+
+## English
+
+BlockShell is a client-side Fabric mod that opens a local shell inside Minecraft Java Edition. Press **F7** to run a command, hide the terminal to return to the game, and reopen it to check the result. Your session stays active while hidden.
+
+> [!WARNING]
+> Commands run on your computer with the same permissions as Minecraft. They can change or delete files. BlockShell does not filter commands or isolate the shell. Only run commands you understand.
+
+### Installation
+
+1. Set up **Minecraft Java Edition 26.4** with **Java 25** and [Fabric Loader](https://fabricmc.net/use/installer/) **0.20.1 or later**.
+2. Download [BlockShell.jar](https://github.com/stack1245/BlockShell/releases/latest/download/BlockShell.jar) and [Fabric API for 26.4](https://www.curseforge.com/minecraft/mc-mods/fabric-api/files/10273003). Choose the JAR under **Releases → Assets** on GitHub.
+3. Place both JARs in the `mods` folder of the Minecraft instance you play. In Prism Launcher, right-click the instance and select **Edit → Mods → Add File**.
+4. Launch the Fabric instance and enter a world. No server installation is required.
+
+### Usage
+
+| Action | How |
+| --- | --- |
+| Open or resume the shell | Press **F7** in a world. The first session starts in your home directory. |
+| Run a command | Type `echo BlockShell` and press **Enter**. |
+| Hide the terminal | Press **F7** or **Esc**. Running commands continue. |
+| End the session | Type `exit` and press **Enter**. |
+| Change the shortcut | Open **Options → Controls → Key Binds → BlockShell → Toggle Terminal**. |
+
+To change shells, open **Options → BlockShell**. In the Korean settings screen, select a shell under **기본 셸**, then click **완료**. Choose **자동 감지** for automatic detection. If a session is already running, end it with `exit` and reopen the terminal to apply the change.
+
+Tested on Windows with Windows PowerShell and CMD. Linux and macOS shell detection is included but has not been tested on those systems.
+
+## 한국어
+
+BlockShell은 마인크래프트 자바 에디션 안에서 내 컴퓨터의 셸을 여는 클라이언트 전용 Fabric 모드입니다. **F7**로 명령을 실행하고 화면을 숨긴 뒤, 게임을 하다가 다시 열어 결과를 확인할 수 있습니다.
+
+> [!WARNING]
+> 명령은 마인크래프트와 같은 권한으로 내 컴퓨터에서 실행되며 파일을 변경하거나 삭제할 수 있습니다. BlockShell은 명령을 필터링하거나 실행 환경을 격리하지 않습니다. 내용을 이해하는 명령만 실행하십시오.
+
+### 설치 방법
+
+1. **마인크래프트 자바 에디션 26.4**에 **Java 25**와 [Fabric Loader](https://fabricmc.net/use/installer/) **0.20.1 이상**을 설치합니다.
+2. [BlockShell.jar](https://github.com/stack1245/BlockShell/releases/latest/download/BlockShell.jar)와 [26.4용 Fabric API](https://www.curseforge.com/minecraft/mc-mods/fabric-api/files/10273003)를 내려받습니다. GitHub에서는 **Releases → Assets**에 있는 JAR 파일을 선택합니다.
+3. 플레이할 인스턴스의 `mods` 폴더에 두 JAR 파일을 넣습니다. Prism Launcher에서는 인스턴스를 우클릭한 뒤 **편집 → 모드 → 파일 추가**로 설치할 수 있습니다.
+4. Fabric 인스턴스를 실행하고 월드에 접속합니다. 서버에는 설치할 필요가 없습니다.
+
+### 사용법
+
+| 동작 | 방법 |
+| --- | --- |
+| 셸 열기·다시 열기 | 월드에서 **F7**을 누릅니다. 첫 세션은 사용자 홈 폴더에서 시작합니다. |
+| 명령 실행 | `echo BlockShell`을 입력하고 **Enter**를 누릅니다. |
+| 화면 숨기기 | **F7** 또는 **Esc**를 누릅니다. 실행 중인 명령은 계속 진행됩니다. |
+| 세션 종료 | `exit`를 입력하고 **Enter**를 누릅니다. |
+| 단축키 변경 | **설정 → 조작 → 키 설정 → BlockShell → 터미널 토글**에서 변경합니다. |
+
+셸을 바꾸려면 **설정 → BlockShell → 기본 셸**에서 설치된 셸을 선택하고 **완료**를 누릅니다. 운영체제에 맞게 자동으로 선택하려면 **자동 감지**를 고릅니다. 이미 열린 셸은 `exit`로 종료한 뒤 다시 열어야 변경 사항이 적용됩니다.
+
+Windows에서 Windows PowerShell과 CMD로 동작을 확인했습니다. Linux와 macOS의 셸 탐지 기능은 해당 운영체제에서 아직 검증하지 않았습니다.
+
+---
+
+© 2026 stack1245. All Rights Reserved.
