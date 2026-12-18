@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>BlockShell — 마인크래프트 속 나만의 터미널</title>
-<meta name="description" content="F7로 마인크래프트에서 내 PC의 셸을 여세요. BlockShell 1.0.0 다운로드와 설치 방법을 안내합니다.">
+<meta name="description" content="F7로 마인크래프트에서 내 PC의 셸을 여세요. BlockShell 1.1.0 다운로드와 설치 방법을 안내합니다.">
 <meta name="theme-color" content="#f8fbf6">
 <meta property="og:image" content="https://blockshell.st4ck.kr/assets/island.png">
 <link rel="icon" href="assets/mark.png">
-<link rel="preload" href="assets/blockshell-sans.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="style.css?v=3">
+<link rel="preload" href="assets/blockshell-sans.woff2?v=3" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css?v=5">
 <script src="app.js" defer></script>
 </head>
 <body id="top">
@@ -32,10 +32,10 @@
 <main id="main">
 <section class="hero"><div class="wrap intro">
 <div class="copy">
-<a class="release" href="https://github.com/stack1245/BlockShell/releases/tag/v1.0.0"><span>v1.0.0</span><b data-en="Release notes">정식 릴리스</b><svg aria-hidden="true"><use href="#external"/></svg></a>
+<a class="release" href="https://github.com/stack1245/BlockShell/releases/tag/v1.1.0"><span>v1.1.0</span><b data-en="Release notes">정식 릴리스</b><svg aria-hidden="true"><use href="#external"/></svg></a>
 <h1><span data-en="Your terminal,">마인크래프트 속</span><br><em data-en="in Minecraft">나만의 터미널</em><i aria-hidden="true"></i></h1>
 <p data-en="Open your computer’s shell with F7. Run commands and return to your game without switching windows.">F7 한 번으로 내 컴퓨터의 셸을 열어보세요.<br>게임을 벗어나지 않고 명령어를 실행할 수 있습니다.</p>
-<div class="actions"><a class="btn primary" href="https://github.com/stack1245/BlockShell/releases/download/v1.0.0/BlockShell.jar"><svg aria-hidden="true"><use href="#down"/></svg><span data-en="Download">다운로드</span></a>
+<div class="actions"><a class="btn primary" href="https://github.com/stack1245/BlockShell/releases/download/v1.1.0/BlockShell.jar"><svg aria-hidden="true"><use href="#down"/></svg><span data-en="Download">다운로드</span></a>
 <a class="btn" href="#install"><svg aria-hidden="true"><use href="#book"/></svg><span data-en="Install guide">설치 가이드</span></a></div>
 <div class="meta">BlockShell.jar <span>·</span> 4.98 MB <span>·</span> <span data-en="Client only">클라이언트 전용</span></div>
 </div>
@@ -59,7 +59,7 @@
       <h3 data-en="Download both mods">모드 다운로드</h3>
       <p data-en="Download Fabric API for Minecraft 26.4 and BlockShell. Keep both JAR files as they are.">Fabric API와 BlockShell을 받으세요. 두 파일 모두 압축을 풀 필요가 없습니다.</p>
       <div><a href="https://www.curseforge.com/minecraft/mc-mods/fabric-api/files/10273003">Fabric API <svg aria-hidden="true"><use href="#external"/></svg></a>
-      <a href="https://github.com/stack1245/BlockShell/releases/download/v1.0.0/BlockShell.jar">BlockShell.jar <svg aria-hidden="true"><use href="#down"/></svg></a></div>
+      <a href="https://github.com/stack1245/BlockShell/releases/download/v1.1.0/BlockShell.jar">BlockShell.jar <svg aria-hidden="true"><use href="#down"/></svg></a></div>
     </li>
     <li>
       <h3 data-en="Launch the game">게임 실행</h3>
@@ -71,7 +71,8 @@
   <div>
     <h2 data-en="Using the terminal">터미널 사용법</h2>
     <p><kbd>F7</kbd><span data-en=" opens the terminal. Type echo BlockShell and press ">을 눌러 터미널을 열고 echo BlockShell을 입력한 뒤 </span><kbd>Enter</kbd><span data-en=" to see the result.">를 눌러 보세요.</span></p>
-    <p><kbd>F7</kbd> <span data-en="or">또는</span> <kbd>Esc</kbd><span data-en=" hides the terminal and keeps the shell running. To end the session, type ">로 화면을 숨겨도 셸은 계속 실행됩니다. 세션을 끝내려면 </span><code>exit</code><span data-en=" and press Enter.">를 입력하고 Enter를 누르세요.</span></p>
+    <p data-en="Click + for your default shell or use the arrow beside it to choose an installed shell. Click a tab or scroll over the tab bar to switch. Close a tab with × or exit.">+로 기본 셸을 열거나 옆 화살표에서 설치된 셸을 선택하세요. 탭을 클릭하거나 탭 위에서 휠을 굴려 전환하세요. × 또는 exit로 해당 탭을 닫습니다.</p>
+    <p data-en="F7 or Esc hides the terminal. All tabs keep running.">F7이나 Esc로 화면을 숨겨도 모든 탭은 계속 실행됩니다.</p>
   </div>
   <figure>
     <div class="terminal">
@@ -86,7 +87,7 @@ BlockShell
 <section id="faq" class="wrap guide">
 <h2 data-en="Frequently asked questions">자주 묻는 질문</h2>
 <div>
-<details><summary data-en="How do I switch shells?">셸은 어떻게 바꾸나요?</summary><p data-en="Open Options → BlockShell, select a detected shell and click Done. End the existing session with exit and reopen the terminal.">설정 → BlockShell에서 감지된 셸을 선택하고 완료를 누르세요. 기존 셸을 exit로 종료하고 다시 열면 적용됩니다.</p></details>
+<details><summary data-en="How do I switch shells?">셸은 어떻게 바꾸나요?</summary><p data-en="Open Options → BlockShell, select a detected shell and click Done. The change applies to new tabs.">설정 → BlockShell에서 감지된 셸을 선택하고 완료를 누르세요. 새 탭부터 적용됩니다.</p></details>
 <details><summary data-en="Can I change the shortcut?">F7 대신 다른 키를 쓸 수 있나요?</summary><p data-en="Yes. Go to Options → Controls → Key Binds → BlockShell → Toggle Terminal.">설정 → 조작 → 키 설정 → BlockShell → 터미널 토글에서 원하는 키로 바꿀 수 있습니다.</p></details>
 <details><summary data-en="Which operating systems are supported?">어떤 운영체제에서 쓸 수 있나요?</summary><p data-en="Windows PowerShell and CMD have been tested. Linux and macOS shell detection is included, but has not been tested on those systems.">Windows에서 PowerShell과 CMD를 검증했습니다. Linux와 macOS의 셸 자동 감지는 해당 운영체제에서 아직 테스트하지 않았습니다.</p></details>
 </div></section></main>

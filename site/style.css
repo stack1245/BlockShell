@@ -1,4 +1,4 @@
-@font-face{font-family:BlockShellSans;src:url(assets/blockshell-sans.woff2) format("woff2");font-weight:100 900;font-display:swap}
+@font-face{font-family:BlockShellSans;src:url(assets/blockshell-sans.woff2?v=3) format("woff2");font-weight:100 900;font-display:swap}
 :root{--ink:#131c1a;--muted:#505d58;--green:#008646;--line:#dbe3dd;--lime:#52ef85;--paper:#fafcf8;--radius:9px}
 *{box-sizing:border-box}
 body{margin:0;color:var(--ink);font:500 16px/1.6 BlockShellSans,system-ui,sans-serif;letter-spacing:-.015em;word-break:keep-all;overflow-wrap:anywhere}
