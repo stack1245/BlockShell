@@ -51,3 +51,44 @@ let initial = 'ko';
 try { initial = localStorage.getItem('language') || initial; } catch {}
 changeLanguage(initial);
 panels(null);
+
+const download = document.querySelector('#download');
+const game = download.querySelector('#gameVersion');
+const all = download.querySelector('#allVersions');
+const builds = [...download.querySelectorAll('input[name="release"]')];
+const fileLinks = new Map([...document.querySelectorAll('[data-build]')].map(a => [a.dataset.build, a.href]));
+download.querySelector('#fabricDownload').href = document.querySelector('#install a[href*="/fabric-api/"]').href;
+
+function updateDownload() {
+  const legacy = builds[1].closest('label');
+  legacy.hidden = !all.checked;
+  if (legacy.hidden) builds[0].checked = true;
+  const version = builds.find(input => input.checked).value;
+  const file = fileLinks.get(version);
+  download.querySelector('#getJar').href = file;
+  download.querySelector('#notes').href = file.replace('/download/', '/tag/').replace('/BlockShell.jar', '');
+  download.querySelector('#selectedBuild').textContent = version;
+  for (const input of builds) {
+    input.nextElementSibling.querySelector('small').dataset.compat = ' · ' + game.value + ' · Fabric';
+  }
+}
+
+for (const link of document.querySelectorAll('[data-build]')) {
+  link.setAttribute('aria-haspopup', 'dialog');
+  link.addEventListener('click', event => {
+    if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey || !download.showModal) return;
+    event.preventDefault();
+    all.checked = link.dataset.build !== builds[0].value;
+    builds.find(input => input.value === link.dataset.build).checked = true;
+    updateDownload();
+    download.showModal();
+  });
+}
+download.addEventListener('change', updateDownload);
+download.querySelector('#closeDownload').addEventListener('click', () => download.close());
+download.addEventListener('click', event => {
+  if (event.target !== download) return;
+  const box = download.getBoundingClientRect();
+  if (event.clientX < box.left || event.clientX > box.right || event.clientY < box.top || event.clientY > box.bottom)
+    download.close();
+});
