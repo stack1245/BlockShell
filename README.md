@@ -28,10 +28,12 @@ BlockShell is a client-side Fabric mod that opens a local shell inside Minecraft
 | Open or resume the shell | Press **F7** in a world. The first session starts in your home directory. |
 | Run a command | Type `echo BlockShell` and press **Enter**. |
 | Hide the terminal | Press **F7** or **Esc**. Running commands continue. |
-| End the session | Type `exit` and press **Enter**. |
+| Open a tab | Click **+** to start an independent shell. |
+| Switch tabs | Click a tab or scroll over the tab bar. |
+| Close a tab | Click **×** or type `exit` and press **Enter**. |
 | Change the shortcut | Open **Options → Controls → Key Binds → BlockShell → Toggle Terminal**. |
 
-To change shells, open **Options → BlockShell**. In the Korean settings screen, select a shell under **기본 셸**, then click **완료**. Choose **자동 감지** for automatic detection. If a session is already running, end it with `exit` and reopen the terminal to apply the change.
+To change shells, open **Options → BlockShell**. In the Korean settings screen, select a shell under **기본 셸**, then click **완료**. Choose **자동 감지** for automatic detection. The new setting applies to new tabs.
 
 Tested on Windows with Windows PowerShell and CMD. Linux and macOS shell detection is included but has not been tested on those systems.
 
@@ -56,10 +58,12 @@ BlockShell은 마인크래프트 자바 에디션 안에서 내 컴퓨터의 셸
 | 셸 열기·다시 열기 | 월드에서 **F7**을 누릅니다. 첫 세션은 사용자 홈 폴더에서 시작합니다. |
 | 명령 실행 | `echo BlockShell`을 입력하고 **Enter**를 누릅니다. |
 | 화면 숨기기 | **F7** 또는 **Esc**를 누릅니다. 실행 중인 명령은 계속 진행됩니다. |
-| 세션 종료 | `exit`를 입력하고 **Enter**를 누릅니다. |
+| 새 탭 | **+**를 눌러 독립된 셸을 엽니다. |
+| 탭 전환 | 탭을 클릭하거나 탭 표시줄에서 휠을 굴립니다. |
+| 탭 종료 | **×**를 누르거나 `exit`를 입력하고 **Enter**를 누릅니다. |
 | 단축키 변경 | **설정 → 조작 → 키 설정 → BlockShell → 터미널 토글**에서 변경합니다. |
 
-셸을 바꾸려면 **설정 → BlockShell → 기본 셸**에서 설치된 셸을 선택하고 **완료**를 누릅니다. 운영체제에 맞게 자동으로 선택하려면 **자동 감지**를 고릅니다. 이미 열린 셸은 `exit`로 종료한 뒤 다시 열어야 변경 사항이 적용됩니다.
+셸을 바꾸려면 **설정 → BlockShell → 기본 셸**에서 설치된 셸을 선택하고 **완료**를 누릅니다. 운영체제에 맞게 자동으로 선택하려면 **자동 감지**를 고릅니다. 변경한 설정은 새 탭부터 적용됩니다.
 
 Windows에서 Windows PowerShell과 CMD로 동작을 확인했습니다. Linux와 macOS의 셸 탐지 기능은 해당 운영체제에서 아직 검증하지 않았습니다.
 
