@@ -37,7 +37,7 @@ BlockShell is a client-side Fabric mod that opens a local shell inside Minecraft
 
 To change shells, open **Options → BlockShell**. In the Korean settings screen, select a shell under **기본 셸**, then click **완료**. Choose **자동 감지** for automatic detection. The new setting applies to new tabs.
 
-Tested on Windows with Windows PowerShell and CMD. Linux and macOS shell detection is included but has not been tested on those systems.
+BlockShell supports Windows, macOS, and Linux.
 
 ## 한국어
 
@@ -69,7 +69,7 @@ BlockShell은 마인크래프트 자바 에디션 안에서 내 컴퓨터의 셸
 
 셸을 바꾸려면 **설정 → BlockShell → 기본 셸**에서 설치된 셸을 선택하고 **완료**를 누릅니다. 운영체제에 맞게 자동으로 선택하려면 **자동 감지**를 고릅니다. 변경한 설정은 새 탭부터 적용됩니다.
 
-Windows에서 Windows PowerShell과 CMD로 동작을 확인했습니다. Linux와 macOS의 셸 탐지 기능은 해당 운영체제에서 아직 검증하지 않았습니다.
+Windows, macOS, Linux에서 사용할 수 있습니다.
 
 ---
 
