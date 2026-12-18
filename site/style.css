@@ -1,4 +1,4 @@
-@font-face{font-family:BlockShellSans;src:url(assets/blockshell-sans.woff2?v=6) format("woff2");font-weight:100 900;font-display:swap}
+@font-face{font-family:BlockShellSans;src:url(assets/blockshell-sans.woff2?v=7) format("woff2");font-weight:100 900;font-display:swap}
 :root{--ink:#131c1a;--muted:#505d58;--green:#008646;--line:#dbe3dd;--lime:#52ef85;--paper:#fafcf8;--radius:9px}
 *{box-sizing:border-box}
 body{margin:0;color:var(--ink);font:500 16px/1.6 BlockShellSans,system-ui,sans-serif;letter-spacing:-.015em;word-break:keep-all;overflow-wrap:anywhere}
@@ -141,8 +141,16 @@ body:has(#download[open]){overflow:hidden}
 .download-body{padding:20px 24px}
 .filters{display:grid;grid-template-columns:1fr 1fr;gap:14px}
 .filters span,.release-heading h3,.dependency>span{font-size:15px;font-weight:680}
-.filters select,.loader{margin-top:6px;padding:0 12px;border:1px solid #ccd5cf;background:white;border-radius:8px;height:42px;width:100%;font:inherit;color:inherit}
-.filters select{cursor:pointer}.loader small{margin-left:auto;color:var(--muted)}
+#gameVersion,.loader{display:flex;align-items:center;justify-content:space-between;margin-top:6px;padding:0 12px;border:1px solid #e4e4e7;background:white;border-radius:8px;height:36px;width:100%;font-size:14px;color:#18181b;box-shadow:0 1px 2px #0000000d}
+.version-picker{position:relative}
+#gameValue{font:inherit}
+#gameVersion svg{width:16px;height:16px;opacity:.55}
+#gameVersion:focus-visible,#gameVersion[aria-expanded=true]{outline:none;border-color:#a1a1aa;box-shadow:0 0 0 3px #a1a1aa45}
+#gameList{position:absolute;z-index:2;top:calc(100% + 5px);left:0;width:100%;padding:4px;border:1px solid #e4e4e7;background:white;border-radius:8px;box-shadow:0 4px 6px -1px #0001,0 2px 4px -2px #0002}
+#gameList [role=option]{position:relative;padding:6px 28px 6px 8px;line-height:20px;font-size:14px;border-radius:5px;color:#18181b;cursor:pointer}
+#gameList .highlight{background:#f4f4f5}
+#gameList [aria-selected=true]::after{content:"";position:absolute;right:13px;top:9px;width:5px;height:10px;border:solid currentColor;border-width:0 1.6px 1.6px 0;transform:rotate(45deg)}
+.loader small{margin-left:auto;color:var(--muted)}
 .release-heading,.dependency,.download-foot{justify-content:space-between}
 .release-heading{margin:22px 0 10px}
 .release-heading label:not([hidden]){font-size:13px;gap:5px;cursor:pointer}
@@ -166,3 +174,5 @@ body:has(#download[open]){overflow:hidden}
 #getJar{padding:0 10px;font-size:14px;gap:5px}
 .versions label{padding:10px}.versions small{font-size:12px}
 }
+
+#jarName{margin-top:9px;color:var(--muted);font:13px/1.5 Consolas,monospace;overflow-wrap:anywhere}

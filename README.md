@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="#english">English</a> · <a href="#한국어">한국어</a> ·
-  <a href="https://github.com/stack1245/BlockShell/releases/latest/download/BlockShell.jar">Download BlockShell.jar</a>
+  <a href="https://github.com/stack1245/BlockShell/releases/download/v1.1.1/BlockShell-1.1.1-fabric-mc26.4-26.4.1.jar">Download BlockShell 1.1.1</a>
 </p>
 
 ## English
@@ -19,8 +19,8 @@ BlockShell is a client-side Fabric mod that opens a local shell inside Minecraft
 [BlockShell 1.1.1](https://github.com/stack1245/BlockShell/releases/tag/v1.1.1) supports Minecraft 26.4 and 26.4.1 with the same JAR. [1.1.0](https://github.com/stack1245/BlockShell/releases/tag/v1.1.0) and [1.0.0](https://github.com/stack1245/BlockShell/releases/tag/v1.0.0) are for 26.4 only. Install one version at a time.
 
 1. Set up **Minecraft Java Edition 26.4 or 26.4.1** with **Java 25** and [Fabric Loader](https://fabricmc.net/use/installer/) **0.20.1 or later**.
-2. Download [BlockShell.jar](https://github.com/stack1245/BlockShell/releases/latest/download/BlockShell.jar) and [Fabric API for both versions](https://maven.fabricmc.net/net/fabricmc/fabric-api/fabric-api/0.169.5+26.4.1/fabric-api-0.169.5+26.4.1.jar). Choose the JAR under **Releases → Assets** on GitHub.
-3. Place both JARs in the `mods` folder of the Minecraft instance you play. In Prism Launcher, right-click the instance and select **Edit → Mods → Add File**.
+2. Download [BlockShell 1.1.1](https://github.com/stack1245/BlockShell/releases/download/v1.1.1/BlockShell-1.1.1-fabric-mc26.4-26.4.1.jar) and [Fabric API for both versions](https://maven.fabricmc.net/net/fabricmc/fabric-api/fabric-api/0.169.5+26.4.1/fabric-api-0.169.5+26.4.1.jar). Choose the JAR under **Releases → Assets** on GitHub.
+3. Remove any older BlockShell JAR. Place both JARs in the `mods` folder of the Minecraft instance you play. In Prism Launcher, right-click the instance and select **Edit → Mods → Add File**.
 4. Launch the Fabric instance and enter a world. No server installation is required.
 
 ### Usage
@@ -51,8 +51,8 @@ BlockShell은 마인크래프트 자바 에디션 안에서 내 컴퓨터의 셸
 [BlockShell 1.1.1](https://github.com/stack1245/BlockShell/releases/tag/v1.1.1)은 같은 JAR로 마인크래프트 26.4와 26.4.1을 지원합니다. [1.1.0](https://github.com/stack1245/BlockShell/releases/tag/v1.1.0)과 [1.0.0](https://github.com/stack1245/BlockShell/releases/tag/v1.0.0)은 26.4 전용입니다. 한 번에 한 버전만 설치하세요.
 
 1. **마인크래프트 자바 에디션 26.4 또는 26.4.1**에 **Java 25**와 [Fabric Loader](https://fabricmc.net/use/installer/) **0.20.1 이상**을 설치합니다.
-2. [BlockShell.jar](https://github.com/stack1245/BlockShell/releases/latest/download/BlockShell.jar)와 [두 버전 공용 Fabric API](https://maven.fabricmc.net/net/fabricmc/fabric-api/fabric-api/0.169.5+26.4.1/fabric-api-0.169.5+26.4.1.jar)를 내려받습니다. GitHub에서는 **Releases → Assets**에 있는 JAR 파일을 선택합니다.
-3. 플레이할 인스턴스의 `mods` 폴더에 두 JAR 파일을 넣습니다. Prism Launcher에서는 인스턴스를 우클릭한 뒤 **편집 → 모드 → 파일 추가**로 설치할 수 있습니다.
+2. [BlockShell 1.1.1](https://github.com/stack1245/BlockShell/releases/download/v1.1.1/BlockShell-1.1.1-fabric-mc26.4-26.4.1.jar)와 [두 버전 공용 Fabric API](https://maven.fabricmc.net/net/fabricmc/fabric-api/fabric-api/0.169.5+26.4.1/fabric-api-0.169.5+26.4.1.jar)를 내려받습니다. GitHub에서는 **Releases → Assets**에 있는 JAR 파일을 선택합니다.
+3. 기존 BlockShell JAR을 빼고 플레이할 인스턴스의 `mods` 폴더에 두 JAR 파일을 넣습니다. Prism Launcher에서는 인스턴스를 우클릭한 뒤 **편집 → 모드 → 파일 추가**로 설치할 수 있습니다.
 4. Fabric 인스턴스를 실행하고 월드에 접속합니다. 서버에는 설치할 필요가 없습니다.
 
 ### 사용법

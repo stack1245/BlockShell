@@ -59,7 +59,61 @@ const builds = [...download.querySelectorAll('input[name="release"]')];
 const fileLinks = new Map([...document.querySelectorAll('[data-build]')].map(a => [a.dataset.build, a.href]));
 download.querySelector('#fabricDownload').href = document.querySelector('#install a[href*="/fabric-api/"]').href;
 
+const gameList = document.querySelector('#gameList');
+const options = [...gameList.children];
+let cursor = 0;
+
+function highlight(index) {
+  cursor = Math.max(0, Math.min(index, options.length - 1));
+  options.forEach((item, i) => item.classList.toggle('highlight', i === cursor));
+  game.setAttribute('aria-activedescendant', options[cursor].id);
+}
+
+function showList(open) {
+  gameList.hidden = !open;
+  game.setAttribute('aria-expanded', String(open));
+  if (open) highlight(options.findIndex(item => item.textContent === game.value));
+  else game.removeAttribute('aria-activedescendant');
+}
+
+function choose(item) {
+  game.value = item.textContent;
+  showList(false);
+  updateDownload();
+  game.focus({preventScroll:true});
+}
+
+game.addEventListener('click', () => showList(gameList.hidden));
+gameList.addEventListener('pointerdown', event => event.preventDefault());
+gameList.addEventListener('click', event => {
+  if (options.includes(event.target)) choose(event.target);
+});
+gameList.addEventListener('pointermove', event => {
+  if (options.includes(event.target)) highlight(options.indexOf(event.target));
+});
+game.addEventListener('blur', () => showList(false));
+download.addEventListener('close', () => showList(false));
+download.addEventListener('pointerdown', event => {
+  if (!event.target.closest('.version-picker')) showList(false);
+});
+game.addEventListener('keydown', event => {
+  const key = event.key;
+  if (key === 'Escape' && !gameList.hidden) {
+    event.preventDefault();
+    event.stopPropagation();
+    showList(false);
+  } else if (['ArrowDown','ArrowUp','Home','End','Enter',' '].includes(key)) {
+    event.preventDefault();
+    if (gameList.hidden) showList(true);
+    else if (key === 'Enter' || key === ' ') choose(options[cursor]);
+    else if (key === 'Home' || key === 'End') highlight(key === 'Home' ? 0 : options.length - 1);
+    else highlight(cursor + (key === 'ArrowDown' ? 1 : -1));
+  }
+});
+
 function updateDownload() {
+  document.querySelector('#gameValue').textContent = game.value;
+  options.forEach(item => item.setAttribute('aria-selected', String(item.textContent === game.value)));
   const legacySupported = game.value === '26.4';
   all.closest('label').hidden = !legacySupported;
   if (!legacySupported) all.checked = false;
@@ -71,7 +125,8 @@ function updateDownload() {
   const version = builds.find(input => input.checked).value;
   const file = fileLinks.get(version);
   download.querySelector('#getJar').href = file;
-  download.querySelector('#notes').href = file.replace('/download/', '/tag/').replace('/BlockShell.jar', '');
+  download.querySelector('#notes').href = file.slice(0, file.lastIndexOf('/')).replace('/download/', '/tag/');
+  download.querySelector('#jarName').textContent = file.split('/').pop();
   download.querySelector('#selectedBuild').textContent = version;
   for (const input of builds) {
     input.nextElementSibling.querySelector('small').dataset.compat = ' · ' + game.value + ' · Fabric';
