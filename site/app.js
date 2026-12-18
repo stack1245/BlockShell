@@ -60,9 +60,14 @@ const fileLinks = new Map([...document.querySelectorAll('[data-build]')].map(a =
 download.querySelector('#fabricDownload').href = document.querySelector('#install a[href*="/fabric-api/"]').href;
 
 function updateDownload() {
-  const legacy = builds[1].closest('label');
-  legacy.hidden = !all.checked;
-  if (legacy.hidden) builds[0].checked = true;
+  const legacySupported = game.value === '26.4';
+  all.closest('label').hidden = !legacySupported;
+  if (!legacySupported) all.checked = false;
+  for (const input of builds.slice(1)) {
+    input.disabled = !all.checked;
+    input.closest('label').hidden = input.disabled;
+  }
+  if (!all.checked) builds[0].checked = true;
   const version = builds.find(input => input.checked).value;
   const file = fileLinks.get(version);
   download.querySelector('#getJar').href = file;
@@ -79,6 +84,7 @@ for (const link of document.querySelectorAll('[data-build]')) {
     if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey || !download.showModal) return;
     event.preventDefault();
     all.checked = link.dataset.build !== builds[0].value;
+    if (all.checked) game.value = '26.4';
     builds.find(input => input.value === link.dataset.build).checked = true;
     updateDownload();
     download.showModal();

@@ -16,7 +16,7 @@ BlockShell is a client-side Fabric mod that opens a local shell inside Minecraft
 
 ### Installation
 
-Both [1.1.0 (tabs)](https://github.com/stack1245/BlockShell/releases/tag/v1.1.0) and [1.0.0 (single shell)](https://github.com/stack1245/BlockShell/releases/tag/v1.0.0) support both game versions. Install only one. For 26.4.1, replace older copies even if the mod version matches.
+[BlockShell 1.1.1](https://github.com/stack1245/BlockShell/releases/tag/v1.1.1) supports Minecraft 26.4 and 26.4.1 with the same JAR. [1.1.0](https://github.com/stack1245/BlockShell/releases/tag/v1.1.0) and [1.0.0](https://github.com/stack1245/BlockShell/releases/tag/v1.0.0) are for 26.4 only. Install one version at a time.
 
 1. Set up **Minecraft Java Edition 26.4 or 26.4.1** with **Java 25** and [Fabric Loader](https://fabricmc.net/use/installer/) **0.20.1 or later**.
 2. Download [BlockShell.jar](https://github.com/stack1245/BlockShell/releases/latest/download/BlockShell.jar) and [Fabric API for both versions](https://maven.fabricmc.net/net/fabricmc/fabric-api/fabric-api/0.169.5+26.4.1/fabric-api-0.169.5+26.4.1.jar). Choose the JAR under **Releases → Assets** on GitHub.
@@ -48,7 +48,7 @@ BlockShell은 마인크래프트 자바 에디션 안에서 내 컴퓨터의 셸
 
 ### 설치 방법
 
-[1.1.0 (멀티 탭)](https://github.com/stack1245/BlockShell/releases/tag/v1.1.0)과 [1.0.0 (단일 셸)](https://github.com/stack1245/BlockShell/releases/tag/v1.0.0)은 두 게임 버전을 모두 지원합니다. 하나만 설치하세요. 26.4.1에서는 모드 버전이 같아도 기존 파일을 교체하세요.
+[BlockShell 1.1.1](https://github.com/stack1245/BlockShell/releases/tag/v1.1.1)은 같은 JAR로 마인크래프트 26.4와 26.4.1을 지원합니다. [1.1.0](https://github.com/stack1245/BlockShell/releases/tag/v1.1.0)과 [1.0.0](https://github.com/stack1245/BlockShell/releases/tag/v1.0.0)은 26.4 전용입니다. 한 번에 한 버전만 설치하세요.
 
 1. **마인크래프트 자바 에디션 26.4 또는 26.4.1**에 **Java 25**와 [Fabric Loader](https://fabricmc.net/use/installer/) **0.20.1 이상**을 설치합니다.
 2. [BlockShell.jar](https://github.com/stack1245/BlockShell/releases/latest/download/BlockShell.jar)와 [두 버전 공용 Fabric API](https://maven.fabricmc.net/net/fabricmc/fabric-api/fabric-api/0.169.5+26.4.1/fabric-api-0.169.5+26.4.1.jar)를 내려받습니다. GitHub에서는 **Releases → Assets**에 있는 JAR 파일을 선택합니다.
