@@ -128,9 +128,6 @@ function updateDownload() {
   download.querySelector('#notes').href = file.slice(0, file.lastIndexOf('/')).replace('/download/', '/tag/');
   download.querySelector('#jarName').textContent = file.split('/').pop();
   download.querySelector('#selectedBuild').textContent = version;
-  for (const input of builds) {
-    input.nextElementSibling.querySelector('small').dataset.compat = ' · ' + game.value + ' · Fabric';
-  }
 }
 
 for (const link of document.querySelectorAll('[data-build]')) {

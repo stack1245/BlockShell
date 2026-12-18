@@ -159,7 +159,6 @@ body:has(#download[open]){overflow:hidden}
 .versions label+label{margin-top:7px}
 .versions label:has(:checked){background:#f0fcf4;border-color:var(--green)}
 .versions small{display:block;color:var(--muted);font-size:13px}
-.versions small::after{content:attr(data-compat)}
 .versions strong{margin-left:auto;color:#006634;font-size:12px}
 .dependency{margin-top:20px}.dependency a{color:#006938;gap:5px;font-weight:650}.dependency svg{width:16px}
 .download-body p{font-size:14px;margin-top:6px}
