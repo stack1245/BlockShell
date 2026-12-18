@@ -1,4 +1,4 @@
-@font-face{font-family:BlockShellSans;src:url(assets/blockshell-sans.woff2?v=3) format("woff2");font-weight:100 900;font-display:swap}
+@font-face{font-family:BlockShellSans;src:url(assets/blockshell-sans.woff2?v=4) format("woff2");font-weight:100 900;font-display:swap}
 :root{--ink:#131c1a;--muted:#505d58;--green:#008646;--line:#dbe3dd;--lime:#52ef85;--paper:#fafcf8;--radius:9px}
 *{box-sizing:border-box}
 body{margin:0;color:var(--ink);font:500 16px/1.6 BlockShellSans,system-ui,sans-serif;letter-spacing:-.015em;word-break:keep-all;overflow-wrap:anywhere}
@@ -88,6 +88,7 @@ details:first-child summary{padding-top:6px}
 summary::-webkit-details-marker{display:none}
 summary:after{content:"";width:8px;height:8px;flex:none;border:solid currentColor;border-width:0 1.5px 1.5px 0;transform:rotate(45deg);margin:0 5px 4px}
 details[open] summary:after{transform:rotate(225deg)}
+.builds{display:flex;gap:20px;flex-wrap:wrap}.builds a{color:#00713d;text-decoration:underline;text-underline-offset:4px}
 details p{padding:0 24px 22px 0}
 footer{border-top:1px solid var(--line)}
 footer .wrap{padding:30px 0;justify-content:space-between;gap:12px}
