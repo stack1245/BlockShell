@@ -114,14 +114,11 @@ game.addEventListener('keydown', event => {
 function updateDownload() {
   document.querySelector('#gameValue').textContent = game.value;
   options.forEach(item => item.setAttribute('aria-selected', String(item.textContent === game.value)));
-  const legacySupported = game.value === '26.4';
-  all.closest('label').hidden = !legacySupported;
-  if (!legacySupported) all.checked = false;
   for (const input of builds.slice(1)) {
-    input.disabled = !all.checked;
+    input.disabled = !all.checked || Boolean(input.dataset.game && input.dataset.game !== game.value);
     input.closest('label').hidden = input.disabled;
   }
-  if (!all.checked) builds[0].checked = true;
+  if (!builds.some(input => input.checked && !input.disabled)) builds[0].checked = true;
   const version = builds.find(input => input.checked).value;
   const file = fileLinks.get(version);
   download.querySelector('#getJar').href = file;
@@ -136,8 +133,9 @@ for (const link of document.querySelectorAll('[data-build]')) {
     if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey || !download.showModal) return;
     event.preventDefault();
     all.checked = link.dataset.build !== builds[0].value;
-    if (all.checked) game.value = '26.4';
-    builds.find(input => input.value === link.dataset.build).checked = true;
+    const selected = builds.find(input => input.value === link.dataset.build);
+    if (selected.dataset.game) game.value = selected.dataset.game;
+    selected.checked = true;
     updateDownload();
     download.showModal();
   });
